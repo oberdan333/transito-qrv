@@ -3,7 +3,7 @@
  "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Competência e constatação bem destacadas no detalhe, com selos coloridos para Estadual, Municipal e Rodoviária e para mediante abordagem ou possível sem abordagem. Definições e Procedimentos em destaque e abertos. Seção Desenvolvido pelo administrador mais visível e enriquecida com exemplos e enquadramentos das resoluções do CONTRAN. As observações do MBFT não foram alteradas.",
- "baseVersion": 8,
+ "baseVersion": 9,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v8: observação modelo do kadron também na ficha 664-50 (equipamento em desacordo com o CONTRAN, art. 230, X), na seção Desenvolvido pelo administrador: Motocicleta com escapamento não original, sem certificação, adquirido após a vigência da Portaria Inmetro 123/14."
+ "notasBase": "Base v9: auditoria CTB/CONTRAN. Resolução CONTRAN nº 1.031/2026 (Lei Seca): novos códigos 757-91 (recusa álcool) e 757-92 (recusa outra substância) vigentes desde 17/10/2026, 757-90 marcado como código antigo, regra dos dois sinais, proibição de dupla autuação 165+165-A e de recolher a CNH na abordagem. Toxicológico (Lei 14.599/2023): infração em qualquer veículo para condutor C/D/E. Valores e pontos conferidos (art. 258/259, sem reajuste). Observações do MBFT preservadas."
 }
