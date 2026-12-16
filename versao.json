@@ -1,10 +1,10 @@
 {
- "versionCode": 31,
- "versionName": "3.18",
+ "versionCode": 32,
+ "versionName": "3.19",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.18 (uma instalacao): codigos de enquadramento citados nas secoes (ex.: 502-91) ficam destacados e clicaveis, abrindo direto aquela infracao. Conteudo segue so pela base.",
+ "notas": "Atualizacao de programa v3.19 (uma instalacao): teste autorizado com login por CPF e senha para novos usuarios (dono entra sem bloqueio), lista de autorizados revogavel e aba Opiniao dos usuarios. Conteudo segue so pela base.",
  "baseVersion": 21,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
- "versionCodeApkPublicado": 31
+ "versionCodeApkPublicado": 32
 }
