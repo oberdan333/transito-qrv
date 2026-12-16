@@ -1,9 +1,9 @@
 {
- "versionCode": 17,
- "versionName": "3.4",
+ "versionCode": 18,
+ "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Nova seção Desenvolvido pelo administrador no detalhe de cada infração, com outros enquadramentos e observações que costumam aparecer junto na fiscalização, conforme o CTB e resoluções do CONTRAN. As observações do MBFT não foram alteradas.",
- "baseVersion": 5,
+ "notas": "Competência e constatação bem destacadas no detalhe, com selos coloridos para Estadual, Municipal e Rodoviária e para mediante abordagem ou possível sem abordagem. Definições e Procedimentos em destaque e abertos. Seção Desenvolvido pelo administrador mais visível e enriquecida com exemplos e enquadramentos das resoluções do CONTRAN. As observações do MBFT não foram alteradas.",
+ "baseVersion": 6,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v5: campo Desenvolvido pelo administrador em todos os enquadramentos, com lista detalhada de equipamentos obrigatórios nas fichas correlatas."
+ "notasBase": "Base v6: seção Desenvolvido pelo administrador enriquecida com mais exemplos de observações e enquadramentos correlatos conforme resoluções do CONTRAN (equipamentos obrigatórios, capacete, cronotacógrafo, engate, faixas refletivas, placa, carga, escolares e transporte remunerado)."
 }
