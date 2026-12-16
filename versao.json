@@ -3,7 +3,7 @@
  "versionName": "3.3",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Observações da recusa e do álcool começando pelos exemplos do manual (MBFT), por extenso, com o etilômetro da PMES certinho. Sugestões rápidas de busca na tela inicial: cadron, sem CNH, licenciamento, recusa, sem retrovisor, pneu careca, capacete, celular, som alto e empinar. A partir desta versão, atualizações de conteúdo chegam só pela base de dados, sem reinstalar o aplicativo.",
- "baseVersion": 3,
+ "baseVersion": 4,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Recusa (757-90): Exemplo 1 do manual e, logo abaixo, o modelo do condutor devidamente habilitado com resultado negativo para álcool."
+ "notasBase": "Recusa (757-90): modelo do condutor devidamente habilitado junto no Exemplo 1, no mesmo texto."
 }
