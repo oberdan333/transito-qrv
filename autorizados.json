@@ -1,4 +1,4 @@
 {
  "hashes": [],
- "nota": "CPFs autorizados ao teste, apenas hash SHA-256 (bizu-teste-v1: + digitos). Nunca CPF puro."
+ "nota": "Funcionais autorizadas ao teste, apenas hash SHA-256 (bizu-funcional-v1: + funcional normalizada sem pontuacao). Nunca numero puro."
 }
