@@ -1,10 +1,10 @@
 {
- "versionCode": 24,
- "versionName": "3.11",
+ "versionCode": 25,
+ "versionName": "3.12",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.11 (uma instalacao): chips de sugestao com primeira letra maiuscula (Cadron, Sem CNH, Licenciamento, Recusa, Sem retrovisor, Pneu careca, Capacete, Celular, Som alto, Empinar), atalhos Habilitacao/Licenciamento/Estacionar e exemplo de busca Ex.: cadron, sem retrovisor, recusa. Microfone de busca por voz mantido. Conteudo segue so pela base.",
+ "notas": "Atualizacao de programa v3.12 (uma instalacao): removido o microfone/busca por voz; verificacao de atualizacao imediata ao abrir, sem trava, com retentativas automaticas enquanto o app esta aberto (o aviso aparece sozinho, sem sair e entrar de novo); abertura mais rapida (parseia so a base mais nova). Conteudo segue so pela base.",
  "baseVersion": 20,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v20: auditoria das fichas do MBFT; Definicoes e Procedimentos preenchido com nota explicita onde a coluna e vazia no manual ou nao ha ficha no MBFT/2022. Secoes Quando Autuar, Quando Nao Autuar e Observacoes sem vazios; Informacoes Complementares vazia onde o manual diz Nao ha.",
- "versionCodeApkPublicado": 24
+ "versionCodeApkPublicado": 25
 }
