@@ -1,10 +1,10 @@
 {
- "versionCode": 36,
- "versionName": "3.23",
+ "versionCode": 37,
+ "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Correcao do aviso de atualizacao repetido: o aplicativo nao fica mais pedindo para atualizar depois de instalado nem empilha mensagens. Uma instalacao so; conteudo segue so pela base.",
+ "notas": "Trava de aparelho no login de teste: a funcional autorizada so entra no primeiro celular que fizer login; em outro telefone o servidor bloqueia, mesmo com a senha certa. Opiniao segue direto para o desenvolvedor. Uma instalacao so; conteudo segue so pela base.",
  "baseVersion": 21,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
- "versionCodeApkPublicado": 36
+ "versionCodeApkPublicado": 37
 }
