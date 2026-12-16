@@ -3,7 +3,7 @@
  "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Competência e constatação bem destacadas no detalhe, com selos coloridos para Estadual, Municipal e Rodoviária e para mediante abordagem ou possível sem abordagem. Definições e Procedimentos em destaque e abertos. Seção Desenvolvido pelo administrador mais visível e enriquecida com exemplos e enquadramentos das resoluções do CONTRAN. As observações do MBFT não foram alteradas.",
- "baseVersion": 6,
+ "baseVersion": 7,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v6: seção Desenvolvido pelo administrador enriquecida com mais exemplos de observações e enquadramentos correlatos conforme resoluções do CONTRAN (equipamentos obrigatórios, capacete, cronotacógrafo, engate, faixas refletivas, placa, carga, escolares e transporte remunerado)."
+ "notasBase": "Base v7: adicionada observação modelo do kadron nas fichas 665-31 e 665-32 (seção Desenvolvido pelo administrador): Motocicleta com escapamento não original, sem certificação, adquirido após a vigência da Portaria Inmetro 123/14."
 }
