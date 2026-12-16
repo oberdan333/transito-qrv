@@ -3,8 +3,8 @@
  "versionName": "3.7",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Atualizacao de programa v3.7 (uma instalacao): favoritos e ultimas consultadas fixados na tela inicial, copiar observacao ja preenchida, modo noturno, busca por voz e selo CRIME com guia rapido de TCO. Conteudo continua chegando so pela base, sem baixar aplicativo.",
- "baseVersion": 15,
+ "baseVersion": 16,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v15 mantida.",
+ "notasBase": "Base v16: Exemplo 1 da recusa (757-91 e 757-90) simplificado, sem repeticao.",
  "versionCodeApkPublicado": 20
 }
