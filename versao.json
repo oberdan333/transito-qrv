@@ -1,10 +1,10 @@
 {
- "versionCode": 21,
- "versionName": "3.8",
+ "versionCode": 22,
+ "versionName": "3.9",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.8 (uma instalacao): selo TCO ambar separado do selo CRIME vermelho, com penalidade do crime na secao. Conteudo continua chegando so pela base, sem baixar aplicativo.",
- "baseVersion": 18,
+ "notas": "Atualizacao de programa v3.9 (uma instalacao): Definicoes e Procedimentos fechado por padrao no detalhe, policial clica se quiser ver. Conteudo continua chegando so pela base, sem baixar aplicativo.",
+ "baseVersion": 19,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v18: excluido o Exemplo 3 do alcool (516-91), deixando so Exemplo 1 e 2.",
- "versionCodeApkPublicado": 21
+ "notasBase": "Base v19: Exemplo 1 do alcool (516-91) so ate o resultado do teste, sem a parte de liberacao do veiculo.",
+ "versionCodeApkPublicado": 22
 }
