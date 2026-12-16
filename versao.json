@@ -1,10 +1,10 @@
 {
- "versionCode": 33,
- "versionName": "3.20",
+ "versionCode": 34,
+ "versionName": "3.21",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.20 (uma instalacao): login de teste agora pela funcional do policial + senha (dono entra sem bloqueio), lista de autorizados revogavel e aba Opiniao. Conteudo segue so pela base.",
+ "notas": "Atualizacao de programa v3.21 (uma instalacao): login de teste pela funcional do policial + senha (dono entra sem bloqueio), lista de autorizados revogavel e botao grande destacado \"De sua opiniao\" na parte de baixo da tela inicial, com envio por WhatsApp/e-mail ao desenvolvedor. Conteudo segue so pela base.",
  "baseVersion": 21,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
- "versionCodeApkPublicado": 33
+ "versionCodeApkPublicado": 34
 }
