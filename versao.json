@@ -3,8 +3,8 @@
  "versionName": "3.13",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Atualizacao de programa v3.13 (uma instalacao): tela inicial compacta, cabecalho/busca/chips/atalhos/filtros menores para aparecerem bem mais infracoes na tela; Kadron com K no chip e no exemplo da busca (busca aceita kadron e cadron). Conteudo segue so pela base.",
- "baseVersion": 20,
+ "baseVersion": 21,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v20: auditoria das fichas do MBFT; Definicoes e Procedimentos preenchido com nota explicita onde a coluna e vazia no manual ou nao ha ficha no MBFT/2022. Secoes Quando Autuar, Quando Nao Autuar e Observacoes sem vazios; Informacoes Complementares vazia onde o manual diz Nao ha.",
+ "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
  "versionCodeApkPublicado": 26
 }
