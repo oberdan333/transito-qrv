@@ -3,8 +3,8 @@
  "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Atualização de programa opcional congelada a pedido do usuário: conteúdo novo chega só pela base, sem baixar aplicativo. O APK v3.6 (versionCode 19) continua publicado para instalação manual, mas o app não pede mais para baixar.",
- "baseVersion": 14,
+ "baseVersion": 15,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v14: observacao do usuario juntada dentro do Exemplo 1 do 596-70 (ultrapassagem em linha continua): 'Nao foi possivel abordar o veiculo devido ao fluxo de veiculos naquele momento.', num texto so, sem exemplo separado; busca inteligente e observacoes do MBFT mantidas.",
+ "notasBase": "Base v15: frase do Exemplo 1 do 596-70 (ultrapassagem em linha continua) trocada para 'Nao foi possivel fazer a abordagem devido ao fluxo de veiculos naquele momento.', num texto so, sem exemplo separado; busca inteligente e observacoes do MBFT mantidas.",
  "versionCodeApkPublicado": 19
 }
