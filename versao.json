@@ -1,10 +1,10 @@
 {
- "versionCode": 27,
- "versionName": "3.14",
+ "versionCode": 28,
+ "versionName": "3.15",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.14 (uma instalacao): nome do icone Bizu do Transito; dentro do app, Desenvolvido por Sd Oberdan; tela de abertura de 1 segundo Deus seja louvado. Conteudo segue so pela base.",
+ "notas": "Atualizacao de programa v3.15 (uma instalacao): tela de abertura Deus seja louvado por 2 segundos; desenvolvedor SD OBERDAN em maiusculas dentro do app. Conteudo segue so pela base.",
  "baseVersion": 21,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
- "versionCodeApkPublicado": 27
+ "versionCodeApkPublicado": 28
 }
