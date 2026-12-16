@@ -1,10 +1,10 @@
 {
- "versionCode": 20,
- "versionName": "3.7",
+ "versionCode": 21,
+ "versionName": "3.8",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.7 (uma instalacao): favoritos e ultimas consultadas fixados na tela inicial, copiar observacao ja preenchida, modo noturno, busca por voz e selo CRIME com guia rapido de TCO. Conteudo continua chegando so pela base, sem baixar aplicativo.",
+ "notas": "Atualizacao de programa v3.8 (uma instalacao): selo TCO ambar separado do selo CRIME vermelho, com penalidade do crime na secao. Conteudo continua chegando so pela base, sem baixar aplicativo.",
  "baseVersion": 16,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v16: Exemplo 1 da recusa (757-91 e 757-90) simplificado, sem repeticao.",
- "versionCodeApkPublicado": 20
+ "versionCodeApkPublicado": 21
 }
