@@ -1,10 +1,10 @@
 {
- "versionCode": 22,
- "versionName": "3.9",
+ "versionCode": 23,
+ "versionName": "3.10",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de programa v3.9 (uma instalacao): Definicoes e Procedimentos fechado por padrao no detalhe, policial clica se quiser ver. Conteudo continua chegando so pela base, sem baixar aplicativo.",
+ "notas": "Atualizacao de programa v3.10 (uma instalacao): corrige secoes expansives do detalhe (Quando Autuar, Quando Nao Autuar, Crime, Informacoes Complementares) que mudavam a seta mas nao mostravam o conteudo. Definicoes e Procedimentos continua fechado por padrao. Conteudo segue so pela base.",
  "baseVersion": 19,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v19: Exemplo 1 do alcool (516-91) so ate o resultado do teste, sem a parte de liberacao do veiculo.",
- "versionCodeApkPublicado": 22
+ "versionCodeApkPublicado": 23
 }
