@@ -14,7 +14,8 @@
   "1aa31964c7240cd80938b77f563193bb22101a44ebafa2a6e703c073a53978cd",
   "50a21ba5c0c2b6e96ac894659315a3a6fb8f6494679c8c342aa8fbeb0c8796f7",
   "9d81fc12cccd4afdd04fc83bc447dbbca52505f9ccc56242e102989538984a17",
-  "8d424b67e4fff381e961d83ef65a9d1f7bf2566b3ce9e85082d1d757d8c28764"
+  "8d424b67e4fff381e961d83ef65a9d1f7bf2566b3ce9e85082d1d757d8c28764",
+  "b5b3d97e9d45c6c0e3bec0ea1d0a8641ee45356e024602e9786c5b0d905df80f"
  ],
  "nota": "Funcionais autorizadas ao teste, apenas hash SHA-256 (bizu-funcional-v1: + funcional normalizada sem pontuacao). Nunca numero puro."
 }
