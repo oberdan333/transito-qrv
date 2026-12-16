@@ -3,7 +3,7 @@
  "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Competência e constatação bem destacadas no detalhe, com selos coloridos para Estadual, Municipal e Rodoviária e para mediante abordagem ou possível sem abordagem. Definições e Procedimentos em destaque e abertos. Seção Desenvolvido pelo administrador mais visível e enriquecida com exemplos e enquadramentos das resoluções do CONTRAN. As observações do MBFT não foram alteradas.",
- "baseVersion": 10,
+ "baseVersion": 11,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v10: observação modelo de liberação do veículo (\"Veículo retirado e liberado para condutor devidamente habilitado, nome (   ), CPF (   ), CNH válida até (   ).\") adicionada ao final dos exemplos de observações das fichas de álcool (516-91, 516-92), recusa (757-90, 757-91, 757-92) e habilitação com retenção do veículo até apresentação de condutor habilitado (501-00 sem CNH e correlatos, 42 fichas no total), sem apagar nenhuma observação existente."
+ "notasBase": "Base v11: observação de liberação do veículo juntada dentro do Exemplo 1, num texto só, nas fichas sem CNH (501-00), álcool (516-91, 516-92) e recusa (757-90, 757-91, 757-92), removendo o exemplo separado dela; demais exemplos mantidos. Regra: observação complementar entra junto do exemplo principal, sem criar exemplo separado."
 }
