@@ -1,1 +1,9 @@
-{"apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk", "notas": "Descrições das infrações por extenso: corrigidas as tipificações resumidas abreviadas do manual (ex.: recusa ao teste do etilômetro, 757-90), agora legíveis na lista e no detalhe.", "versionCode": 15, "versionName": "3.2"}
+{
+ "versionCode": 16,
+ "versionName": "3.3",
+ "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
+ "notas": "Observações da recusa e do álcool começando pelos exemplos do manual (MBFT), por extenso, com o etilômetro da PMES certinho. Sugestões rápidas de busca na tela inicial: cadron, sem CNH, licenciamento, recusa, sem retrovisor, pneu careca, capacete, celular, som alto e empinar. A partir desta versão, atualizações de conteúdo chegam só pela base de dados, sem reinstalar o aplicativo.",
+ "baseVersion": 1,
+ "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
+ "notasBase": "Base inicial de infrações (473 enquadramentos conferidos no MBFT)."
+}
