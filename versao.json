@@ -1,9 +1,10 @@
 {
- "versionCode": 19,
- "versionName": "3.6",
+ "versionCode": 18,
+ "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Correção da atualização: conteúdo novo chega só pela base, sem reinstalar; aviso de programa novo aparece uma vez e, se adiado, não fica repetindo. Competência, constatação e definições em destaque.",
+ "notas": "Atualização de programa opcional congelada a pedido do usuário: conteúdo novo chega só pela base, sem baixar aplicativo. O APK v3.6 (versionCode 19) continua publicado para instalação manual, mas o app não pede mais para baixar.",
  "baseVersion": 11,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v11: observação de liberação do veículo juntada dentro do Exemplo 1, num texto só, nas fichas sem CNH (501-00), álcool (516-91, 516-92) e recusa (757-90, 757-91, 757-92), removendo o exemplo separado dela; demais exemplos mantidos. Regra: observação complementar entra junto do exemplo principal, sem criar exemplo separado."
+ "notasBase": "Base v11: observação de liberação do veículo juntada dentro do Exemplo 1, num texto só, nas fichas sem CNH (501-00), álcool (516-91, 516-92) e recusa (757-90, 757-91, 757-92), removendo o exemplo separado dela; demais exemplos mantidos. Regra: observação complementar entra junto do exemplo principal, sem criar exemplo separado.",
+ "versionCodeApkPublicado": 19
 }
