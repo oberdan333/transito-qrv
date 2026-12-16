@@ -3,8 +3,8 @@
  "versionName": "3.5",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Atualização de programa opcional congelada a pedido do usuário: conteúdo novo chega só pela base, sem baixar aplicativo. O APK v3.6 (versionCode 19) continua publicado para instalação manual, mas o app não pede mais para baixar.",
- "baseVersion": 12,
+ "baseVersion": 13,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v12: busca inteligente por situacao da rua reforcada nos sinonimos (garagem->546-00, cadron/kadron->665-32 e 664-50, sem retrovisor, pneu careca, sem CNH->501-00, licenciamento->659-92, recusa->757-91, capacete, celular->763-31, som alto, empinar, chinelo, insulfilm, placa tapada/ilegivel->660-20, farol queimado, seta, cinto, crianca no colo, vaga idoso/deficiente, contramao->572-00, sinal vermelho, ultrapassagem faixa continua->596-70), com o enquadramento certo em primeiro; observacoes do MBFT intactas.",
+ "notasBase": "Base v13: busca de ultrapassagem reforcada (ultrapassar, ultrapassagem, linha continua, divisao de fluxo oposto e faixa continua trazem primeiro o 596-70, art. 203, V, seguidos das demais ultrapassagens relacionadas); busca inteligente da v12 mantida; observacoes do MBFT intactas.",
  "versionCodeApkPublicado": 19
 }
