@@ -1,10 +1,10 @@
 {
- "versionCode": 38,
- "versionName": "3.25",
+ "versionCode": 37,
+ "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Nova interface: botoes Habilitacao, Licenciamento e Embriaguez; atalhos Kadron, Furar sinal e Estacionar. IMPORTANTE, so nesta versao: se a instalacao falhar por conflito com a versao antiga, desinstale o aplicativo antigo e instale a versao nova em seguida. Depois de instalar, faca login novamente com sua funcional e crie sua senha de novo. Favoritos e recentes serao zerados nesta troca. As proximas atualizacoes de conteudo continuam chegando so pela base, sem reinstalar.",
+ "notas": "Trava de aparelho no login de teste: a funcional autorizada so entra no primeiro celular que fizer login; em outro telefone o servidor bloqueia, mesmo com a senha certa. Opiniao segue direto para o desenvolvedor. Uma instalacao so; conteudo segue so pela base.",
  "baseVersion": 24,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v24: na infracao 605-01 (avancar o sinal vermelho), novo Exemplo 2 de observacao para veiculo abordado, retido e liberado; o exemplo da conversao a direita sem sinalizacao permissiva passou a ser o Exemplo 3.",
- "versionCodeApkPublicado": 38
+ "versionCodeApkPublicado": 37
 }
