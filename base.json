@@ -1,5 +1,5 @@
 {
- "baseVersion": 35,
+ "baseVersion": 36,
  "atualizadaEm": "17/12/2026",
  "itens": [
   [
@@ -293,7 +293,7 @@
    "Quem entrega ou permite a condução a pessoa sem habilitação (ou cassada/suspensa, categoria diversa, vencida ou sem condições) comete o crime do art. 310 do CTB: cabe TCO contra o proprietário/entregador, mesmo que ele não esteja no local — a declaração dele (entregou ou não entregou) é decisiva. Se tomaram o veículo sem autorização, não há TCO.",
    "1. Proprietário que entregar a direção do veículo a condutor que não possuir documento de habilitação ou que se encontrar em qualquer das hipóteses previstas no campo “Quando Autuar”, do enquadramento: 501-00, art. 162, I.",
    "1. Proprietário ausente ou proprietário \"pessoa jurídica\", utilizar enquadramento específico: 511-80, art. 164 c/c 162, I.\n2. Quando a pessoa que entregou a direção do veículo não for o proprietário, utilizar o enquadramento específico: 511-80, art. 164 c/c 162, I.\n3. Proprietário que entregar a direção do veículo a condutor que se encontrar em qualquer das hipóteses previstas no campo “Quando NÃO Autuar”, do enquadramento: 501-00, art. 162, I.\n4. Quando o proprietário do veículo for o condutor não habilitado.",
-   "Proprietário ensinando o condutor a dirigir.;;Proprietário como passageiro do veículo.;;Veículo retirado e liberado para condutor devidamente habilitado, nome ( ), CPF ( ), CNH válida até ( ).",
+   "Proprietário como passageiro do veículo. Veículo retido e liberado para condutor devidamente habilitado, nome (), CPF (), CNH válida até ().;;Proprietário ensinando o condutor a dirigir.",
    "menor dirigindo menor idade menor ao volante entregar emprestar veiculo nao habilitado permitir dirigir entregar veiculo a pessoa sem habilitacao, ppd ou acc",
    "1. A conduta \"entregar\" exige a presença do proprietário junto ao condutor não habilitado, no momento da abordagem.\n2. A conduta \"permitir\" caracteriza-se pela ausência do proprietário junto ao condutor não habilitado, no momento da abordagem.\n3. Em caso de veículo objeto de penhor ou de contrato de arrendamento mercantil, comodato, aluguel ou arrendamento não vinculado ao financiamento do veículo, o possuidor, registrado no órgão executivo de trânsito do Estado ou Distrito Federal, equipara-se ao proprietário do veículo.\n4. Por se tratar de crime de mera conduta, adotar providências junto à autoridade competente para registro do crime do art. 310 do CTB.\n5. A autuação neste enquadramento deve ser precedida da lavratura de AIT no enquadramento específico: 501-00, art. 162, I.",
    "",
