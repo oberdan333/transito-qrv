@@ -3,8 +3,8 @@
  "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Trava de aparelho no login de teste: a funcional autorizada so entra no primeiro celular que fizer login; em outro telefone o servidor bloqueia, mesmo com a senha certa. Opiniao segue direto para o desenvolvedor. Uma instalacao so; conteudo segue so pela base.",
- "baseVersion": 23,
+ "baseVersion": 24,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v23: na infracao 605-01 (avancar o sinal vermelho), o Exemplo 1 de observacao passou a ser o veiculo que passou pela linha de retencao com o semaforo no vermelho, sem abordagem pelo fluxo de veiculos; o Exemplo 2 ficou sendo a conversao a direita sem sinalizacao permissiva.",
+ "notasBase": "Base v24: na infracao 605-01 (avancar o sinal vermelho), novo Exemplo 2 de observacao para veiculo abordado, retido e liberado; o exemplo da conversao a direita sem sinalizacao permissiva passou a ser o Exemplo 3.",
  "versionCodeApkPublicado": 37
 }
