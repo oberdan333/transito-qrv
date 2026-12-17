@@ -3,8 +3,8 @@
  "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Trava de aparelho no login de teste: a funcional autorizada so entra no primeiro celular que fizer login; em outro telefone o servidor bloqueia, mesmo com a senha certa. Opiniao segue direto para o desenvolvedor. Uma instalacao so; conteudo segue so pela base.",
- "baseVersion": 21,
+ "baseVersion": 22,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v21: busca inteligente por temas/situacoes da rua (direcao perigosa traz manobra/ameaca/racha/empinar; chinelo/calcado 734-00; bebado, fugiu, sem placa, moto barulhenta, farol apagado, calcada, fila dupla, crianca solta, passageiro sem capacete e mais sinonimos coloquiais, enquadramento certo primeiro). Teste de busca 71 de 71.",
+ "notasBase": "Base v22: na infracao 511-80 (permitir posse e conducao a pessoa sem CNH), o Exemplo 1 de observacao passou a reunir tambem a liberacao do veiculo para condutor habilitado (nome, CPF e validade da CNH), que antes era o Exemplo 3; o Exemplo 2 (AIT do art. 162, I) segue igual e o Exemplo 3 foi excluido.",
  "versionCodeApkPublicado": 37
 }
