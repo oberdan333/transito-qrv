@@ -1,10 +1,10 @@
 {
- "versionCode": 37,
- "versionName": "3.24",
+ "versionCode": 44,
+ "versionName": "3.31",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Atualizacao de conteudo pela base, sem reinstalar.",
+ "notas": "Busca inteligente e dialogo de preencher e copiar com escrita bem nitida. Atualizacao do programa por dentro do aplicativo; conteudo continua chegando pela base, sem reinstalar.",
  "baseVersion": 30,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v30: na 661-02 (caracteristica alterada), exemplos da motocicleta sem mangote do filtro de ar no topo, com campo do numero do GRD.",
- "versionCodeApkPublicado": 37
+ "versionCodeApkPublicado": 44
 }
