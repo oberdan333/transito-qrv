@@ -1,10 +1,10 @@
 {
- "versionCode": 43,
- "versionName": "3.30",
+ "versionCode": 37,
+ "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Busca inteligente: digite do seu jeito (sem retrovisor, kadron, farol de LED, farol queimado, sem placa, pneu careca, chassi, sem documento) que a infracao certa aparece em primeiro, com previa do exemplo. Atualizacao do programa por dentro do aplicativo; conteudo continua chegando pela base, sem reinstalar.",
  "baseVersion": 28,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v28: limpeza das infracoes repetidas (475 para 449, sem perder termos de busca) e exemplos do kadron no topo da 664-50, com campo do numero do GRD.",
- "versionCodeApkPublicado": 43
+ "versionCodeApkPublicado": 37
 }
