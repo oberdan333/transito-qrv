@@ -3,8 +3,8 @@
  "versionName": "3.33",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Versao corrigida sem o bloqueio do Google: interface nova, busca inteligente, escrita nitida e campo de preencher destacado em verde. Conteudo continua chegando pela base, sem reinstalar.",
- "baseVersion": 32,
+ "baseVersion": 33,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Novo exemplo na 659-91: veiculo novo sem registro usado para finalidade diversa da prevista na Resolucao CONTRAN 911/2022, com retencao/remocao e campo para numero da GRV.",
+ "notasBase": "Novos exemplos na 546-00: veiculo estacionado em frente a guia de calcada rebaixada/garagem, com remocao para patio credenciado e campo para numero da GRV, e com irregularidade sanada no local.",
  "versionCodeApkPublicado": 46
 }
