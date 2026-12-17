@@ -3,8 +3,8 @@
  "versionName": "3.33",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Versao corrigida sem o bloqueio do Google: interface nova, busca inteligente, escrita nitida e campo de preencher destacado em verde. Conteudo continua chegando pela base, sem reinstalar.",
- "baseVersion": 30,
+ "baseVersion": 31,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v30: na 661-02 (caracteristica alterada), exemplos da motocicleta sem mangote do filtro de ar no topo, com campo do numero do GRD.",
+ "notasBase": "Base v31: correção séria do selo de crime conforme a ficha do MBFT; selo somente nas infrações marcadas como crime de trânsito. Sem placa (658-00) e placa ilegível (660-20), por si só, são infrações administrativas gravíssimas com remoção, sem selo de crime; art. 311 do Código Penal somente se houver violação ou falsificação de elemento identificador.",
  "versionCodeApkPublicado": 46
 }
