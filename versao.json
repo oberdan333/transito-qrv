@@ -3,8 +3,8 @@
  "versionName": "3.24",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Atualizacao de conteudo pela base, sem reinstalar.",
- "baseVersion": 29,
+ "baseVersion": 30,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Base v29: busca inteligente pela base - digite do seu jeito (sem retrovisor, retrovisor diferente, kadron, farol de LED, farol queimado, sem placa, placa ilegivel, pneu careca, chassi, sem documento, recusa, garagem) que a infracao certa aparece em primeiro. Sem baixar nada: atualizacao so de conteudo.",
+ "notasBase": "Base v30: na 661-02 (caracteristica alterada), exemplos da motocicleta sem mangote do filtro de ar no topo, com campo do numero do GRD.",
  "versionCodeApkPublicado": 37
 }
