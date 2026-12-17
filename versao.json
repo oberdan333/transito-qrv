@@ -1,10 +1,10 @@
 {
- "versionCode": 41,
- "versionName": "3.28",
+ "versionCode": 42,
+ "versionName": "3.29",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
- "notas": "Nova interface: botoes grandes Habilitacao, Licenciamento e Embriaguez; atalhos Kadron, Furar sinal e Estacionar. Licenciamento abre com a 659-92, Estacionar com a 546-00, Furar sinal com a 605-01 e Embriaguez com a recusa 757-90. Atualizacao do programa uma vez so; as atualizacoes de conteudo continuam chegando so pela base, sem reinstalar.",
+ "notas": "Busca inteligente: digite do seu jeito (sem retrovisor, kadron, farol de LED, farol queimado, sem placa, pneu careca, chassi, sem documento) que a infracao certa aparece em primeiro, com previa do exemplo. Atualizacao do programa uma vez so; conteudo continua chegando pela base, sem reinstalar.",
  "baseVersion": 28,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
  "notasBase": "Base v28: limpeza das infracoes repetidas (475 para 449, sem perder termos de busca) e exemplos do kadron no topo da 664-50, com campo do numero do GRD.",
- "versionCodeApkPublicado": 41
+ "versionCodeApkPublicado": 42
 }
