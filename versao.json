@@ -3,8 +3,8 @@
  "versionName": "3.33",
  "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
  "notas": "Versao corrigida sem o bloqueio do Google: interface nova, busca inteligente, escrita nitida e campo de preencher destacado em verde. Conteudo continua chegando pela base, sem reinstalar.",
- "baseVersion": 34,
+ "baseVersion": 35,
  "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
- "notasBase": "Limpeza na 546-00: removidos exemplos antigos truncados/duplicados, mantidos os exemplos de veiculo em frente a guia rebaixada/garagem com remocao (GRV) e com irregularidade sanada no local.",
+ "notasBase": "Base v35: auditoria completa dos exemplos conforme o MBFT (135 exemplos limpos de lixo de leitura), 514-20 reescrito, 657-20 antirradar com exemplos separados e codigos repetidos deduplicados.",
  "versionCodeApkPublicado": 46
 }
