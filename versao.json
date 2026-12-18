@@ -1,10 +1,10 @@
 {
-  "versionCode": 48,
-  "versionName": "3.35",
+  "versionCode": 49,
+  "versionName": "3.36",
   "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
-  "notas": "Novo icone da aguia Bizu do Transito, tela de abertura de 3 segundos e texto completo no Sobre. Desenvolvido pelo SOLDADO OBERDAN. Conteudo continua chegando pela base, sem reinstalar.",
+  "notas": "Perfil com foto, nome, funcional e graduacao; sair da conta; recuperacao de senha por pergunta e resposta criadas pelo policial; mostrar senha. Conteudo continua chegando pela base, sem reinstalar.",
   "baseVersion": 36,
   "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
   "notasBase": "Base v36: exemplos da 506-10 (entregar veiculo a pessoa sem CNH) reorganizados conforme aprovado: proprietario como passageiro com liberacao para condutor habilitado e proprietario ensinando a dirigir.",
-  "versionCodeApkPublicado": 48
+  "versionCodeApkPublicado": 49
 }
