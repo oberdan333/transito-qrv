@@ -1,10 +1,10 @@
 {
-  "versionCode": 49,
-  "versionName": "3.36",
+  "versionCode": 50,
+  "versionName": "3.37",
   "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
-  "notas": "Perfil com foto, nome, funcional e graduacao; sair da conta; recuperacao de senha por pergunta e resposta criadas pelo policial; mostrar senha. Conteudo continua chegando pela base, sem reinstalar.",
+  "notas": "Pequenos ajustes e melhorias. Conteudo continua chegando pela base, sem reinstalar.",
   "baseVersion": 36,
   "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
   "notasBase": "Base v36: exemplos da 506-10 (entregar veiculo a pessoa sem CNH) reorganizados conforme aprovado: proprietario como passageiro com liberacao para condutor habilitado e proprietario ensinando a dirigir.",
-  "versionCodeApkPublicado": 49
+  "versionCodeApkPublicado": 50
 }
