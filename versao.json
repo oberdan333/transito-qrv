@@ -3,8 +3,8 @@
   "versionName": "3.37",
   "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
   "notas": "Pequenos ajustes e melhorias. Conteudo continua chegando pela base, sem reinstalar.",
-  "baseVersion": 36,
+  "baseVersion": 37,
   "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
-  "notasBase": "Base v36: exemplos da 506-10 (entregar veiculo a pessoa sem CNH) reorganizados conforme aprovado: proprietario como passageiro com liberacao para condutor habilitado e proprietario ensinando a dirigir.",
+  "notasBase": "Base v37: correcao de redacao nos exemplos de observacao: veiculo retido e liberado para condutor devidamente habilitado (antes constava retirado).",
   "versionCodeApkPublicado": 50
 }
