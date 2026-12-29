@@ -3,8 +3,8 @@
   "versionName": "3.37",
   "apk": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/transito-qrv.apk",
   "notas": "Pequenos ajustes e melhorias. Conteudo continua chegando pela base, sem reinstalar.",
-  "baseVersion": 37,
+  "baseVersion": 38,
   "base": "https://raw.githubusercontent.com/oberdan333/transito-qrv/main/base.json",
-  "notasBase": "Base v37: correcao de redacao nos exemplos de observacao: veiculo retido e liberado para condutor devidamente habilitado (antes constava retirado).",
+  "notasBase": "Base v38: codigos de som/barulho 653-00, 654-80, 665-31 e 665-32 sem selo TCO na infracao isolada; TCO apenas se constatada perturbacao efetiva do sossego (art. 42 da Lei de Contravenções Penais).",
   "versionCodeApkPublicado": 50
 }
